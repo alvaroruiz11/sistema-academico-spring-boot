@@ -1,0 +1,13 @@
+services:
+  postgres:
+    container_name: sis_educa
+    image: 'postgres:17.4'
+    restart: always
+    environment:
+      - 'POSTGRES_DB=sis_educa'
+      - 'POSTGRES_PASSWORD=2002'
+      - 'POSTGRES_USER=postgres'
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
